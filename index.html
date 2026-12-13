@@ -761,40 +761,40 @@
                 <h2>MRF-2 Operations & Production</h2>
             </div>
             <div class="grid">
-                <a href="https://docs.google.com/forms/d/1gbFl6ur7ix_9zKTOcJh516uAYq49kHEAOtUPHeGyGU8/viewform" target="_blank"
-                    class="form-card">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeP5XKoCV4WsdGO0js5iePOSy_D2D33Rr12Yw-xjFaDp-2uKw/viewform" target="_blank"
+                    class="form-card" data-edit-url="https://docs.google.com/forms/d/1gbFl6ur7ix_9zKTOcJh516uAYq49kHEAOtUPHeGyGU8/edit#responses">
                     <div class="card-top">
                         <span class="card-tag">MRF-2 Daily</span>
                     </div>
                     <div class="form-title">MRF 2 Daily FOC Production Record</div>
                     <div class="card-footer"><span class="submit-label">Submit Entry <i class="fa-solid fa-arrow-right"></i></span></div>
                 </a>
-                <a href="https://docs.google.com/forms/d/1nYxvGwimqaozwK37t-7aQliLSQ-KFnZqnxhbjLzlBzA/viewform" target="_blank"
-                    class="form-card">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSch6SnLfYIRl3RHQlP-pEM1RLyUIwdBF9HNNWHXj5haHz9nBQ/viewform" target="_blank"
+                    class="form-card" data-edit-url="https://docs.google.com/forms/d/1nYxvGwimqaozwK37t-7aQliLSQ-KFnZqnxhbjLzlBzA/edit#responses">
                     <div class="card-top">
                         <span class="card-tag">MRF-2 Sorting</span>
                     </div>
                     <div class="form-title">MRF 2 Daily Sorting Record</div>
                     <div class="card-footer"><span class="submit-label">Submit Entry <i class="fa-solid fa-arrow-right"></i></span></div>
                 </a>
-                <a href="https://docs.google.com/forms/d/1i5zX_5cVpQw_66FWVmpDbI3wXyK-JjCVh8WSIb576Dc/viewform" target="_blank"
-                    class="form-card">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScfHq0wnji4yUADOI-kcFAKfvXxAu_Rw2YLwfKv8BdS6iDwJA/viewform" target="_blank"
+                    class="form-card" data-edit-url="https://docs.google.com/forms/d/1i5zX_5cVpQw_66FWVmpDbI3wXyK-JjCVh8WSIb576Dc/edit#responses">
                     <div class="card-top">
                         <span class="card-tag">MRF-2 Disposal</span>
                     </div>
                     <div class="form-title">MRF 2 Rejection Disposal</div>
                     <div class="card-footer"><span class="submit-label">Submit Entry <i class="fa-solid fa-arrow-right"></i></span></div>
                 </a>
-                <a href="https://docs.google.com/forms/d/1PuWW1JBnU6slz3cvoCdyAiTyD2e9xgdKBgxNASJLYO8/viewform" target="_blank"
-                    class="form-card">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdkmtLtj_Gz6fjnQ0RKzQ0cENOnE6p2te0ZtgaqUQpKvgCKKA/viewform" target="_blank"
+                    class="form-card" data-edit-url="https://docs.google.com/forms/d/1PuWW1JBnU6slz3cvoCdyAiTyD2e9xgdKBgxNASJLYO8/edit#responses">
                     <div class="card-top">
                         <span class="card-tag">MRF-2 FG Goods</span>
                     </div>
                     <div class="form-title">MRF 2 Daily Finished Goods Record</div>
                     <div class="card-footer"><span class="submit-label">Submit Entry <i class="fa-solid fa-arrow-right"></i></span></div>
                 </a>
-                <a href="https://docs.google.com/forms/d/1gOO73SI0yneEWxWdtzxlilCmepLKqnpo7c5rpztffFI/viewform" target="_blank"
-                    class="form-card">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSep1_X7zdW58kuVUTQBkHZxS6I7I8DXJ6lukyvc10y4a9yp3A/viewform" target="_blank"
+                    class="form-card" data-edit-url="https://docs.google.com/forms/d/1gOO73SI0yneEWxWdtzxlilCmepLKqnpo7c5rpztffFI/edit#responses">
                     <div class="card-top">
                         <span class="card-tag">MRF-2 Baling</span>
                     </div>
@@ -1007,7 +1007,7 @@
             cards.forEach(card => {
                 const href = card.getAttribute('href');
                 if (href && href.includes('/viewform')) {
-                    const responseHref = href.replace('/viewform', '/edit#responses');
+                    const responseHref = card.dataset.editUrl || href.replace('/viewform', '/edit#responses');
                     const footer = card.querySelector('.card-footer');
                     if (footer) {
                         const respBtn = document.createElement('a');
